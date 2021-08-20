@@ -1,0 +1,1 @@
+Segue os Endpoint e seus retornos
